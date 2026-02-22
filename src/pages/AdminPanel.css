@@ -1,0 +1,122 @@
+.admin-wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.admin-topbar {
+  height:90px;
+  background-color:  #1e293b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.brand {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+
+.admin-body {
+  flex: 1;
+  display: flex;
+}
+
+.admin-sidebar {
+  width: 220px;
+  background-color: #1e293b; 
+  color: white;
+  font-weight: bold;
+  padding: 25px 15px;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-sidebar li {
+  margin: 18px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.admin-sidebar li:hover {
+  background-color: #334155;
+}
+
+
+.admin-content {
+  flex: 1;
+  background-color: #f1f5f9;
+  padding: 30px;
+  display: flex;
+  gap: 25px;
+}
+
+
+.card {
+  background-color: white;
+  padding: 10px;          
+  border-radius: 10px;    
+  flex: 1;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
+  transition: 0.3s ease;
+  height: 200px;          
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: flex-start; 
+}
+
+.card:hover {
+  transform: translateY(-3px); 
+}
+
+.card h3 {
+  margin-bottom: 20px;      
+  font-size: 24px;        
+  color: #334155;
+}
+
+.card p {
+  font-size: 20px;        
+  font-weight: bold;
+  color: #0f172a;
+}
+
+.logout-btn {
+  background-color: #ece9e9;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: rgb(15, 12, 12);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #dc2626;
+}
+.sidebar-link {
+  text-decoration: none;
+  color: white;
+  display: block;
+  width: 100%;
+}
+
+.sidebar-link:hover {
+  color: #38bdf8;
+}

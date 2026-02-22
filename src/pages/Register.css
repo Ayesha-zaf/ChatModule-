@@ -1,0 +1,88 @@
+
+.register-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f1f5f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.register-box {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  width: 400px;
+  text-align: center;
+}
+
+.register-box h2 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.register-box p {
+  color: #334155;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.register-form label {
+  text-align: left;
+  font-size: 14px;
+  color: #334155;
+}
+
+.register-form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  font-size: 14px;
+}
+
+.register-form input:focus {
+  border-color: #38bdf8;
+}
+
+
+.register-form button {
+  padding: 12px 0;
+  background-color: #1e293b;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.register-form button:hover {
+  background-color: #334155;
+}
+
+
+.register-footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.register-footer a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.register-footer a:hover {
+  text-decoration: underline;
+}
